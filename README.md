@@ -39,7 +39,7 @@ The feed covers the national rail and bus network published in Trenitalia's NeTE
 | Source | What it provides |
 |---|---|
 | [Italy's NAP](https://www.cciss.it/nap/mmtis/public/en/catalog/Dataset/1077621) | Trenitalia's NeTEx level 1 feed (Italian/EPIP profile): stops, lines, calendars, timetabled passing times, and track geometry (`ServiceLink`). |
-| [MMTIS/badger](https://github.com/MMTIS/badger) | NeTEx to GTFS conversion engine, used as a submodule in `vendor/badger`. The submodule currently points to a [fork](https://github.com/deryclem/badger) that fixes how `ValidDayBits` holes are converted (see Calendars below). |
+| [MMTIS/badger](https://github.com/MMTIS/badger) | NeTEx to GTFS conversion engine, used as a submodule in `vendor/badger`. Needs the `ValidDayBits` fix merged in [MMTIS/badger#195](https://github.com/MMTIS/badger/pull/195) (see Calendars below). |
 | `generate.py` | Pipeline orchestration: download, metadata extraction, conversion, post-processing and sanity checks. |
 | `scripts/generate_shapes.py` | Builds `shapes.txt` from `ServiceLink` geometry, since badger does not write it. |
 
