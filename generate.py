@@ -482,7 +482,7 @@ def sanity_check(gtfs_zip: Path) -> None:
     """
     with zipfile.ZipFile(gtfs_zip) as zf:
         names = set(zf.namelist())
-        required = {"agency.txt", "routes.txt", "stops.txt", "trips.txt", "stop_times.txt", "calendar.txt", "feed_info.txt"}
+        required = {"agency.txt", "routes.txt", "stops.txt", "trips.txt", "stop_times.txt", "calendar.txt", "calendar_dates.txt", "feed_info.txt"}
         missing = required - names
         if missing:
             sys.exit(f"Generated GTFS is missing required files: {sorted(missing)}")
